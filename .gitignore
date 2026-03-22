@@ -1,0 +1,28 @@
+# Dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+*.egg-info/
+
+# Dataset (too large for git — download separately)
+*.csv
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Vercel
+.vercel/
+
+# Environment
+.env
+.env.local
